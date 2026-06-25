@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ONDE ROUGE, des histoires à écouter les yeux ouverts.">
+  <title>ONDE ROUGE | Podcasts originaux</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ONDE ROUGE, accueil">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>ONDE<br>ROUGE</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigation principale">
+      <a href="#podcasts">Podcasts</a>
+      <a href="#nouveautes">Nouveautés</a>
+      <a href="#manifeste">À propos</a>
+    </nav>
+    <button class="search-button" type="button" aria-label="Rechercher">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+    </button>
+    <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero-studio.png" alt="Un auteur de podcast à l’écoute dans un studio baigné de lumière rouge">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Nouveau récit documentaire</p>
+        <h1 id="hero-title">La nuit<br>nous écoute.</h1>
+        <p class="hero-description">Celles et ceux qui parlent quand la ville se tait. Une série originale en 6 épisodes.</p>
+        <button class="primary-button play-trigger" type="button" data-title="La nuit nous écoute" data-subtitle="Épisode 01 · Ceux qui veillent">
+          <span class="play-icon" aria-hidden="true"></span> Écouter maintenant
+        </button>
+      </div>
+      <div class="hero-index" aria-hidden="true"><strong>01</strong><span>— 04</span></div>
+      <div class="scroll-note" aria-hidden="true">Découvrir <i></i></div>
+    </section>
+
+    <section class="latest" id="nouveautes" aria-labelledby="latest-title">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">À la une cette semaine</p>
+          <h2 id="latest-title">Derniers épisodes</h2>
+        </div>
+        <a class="arrow-link" href="#podcasts">Tout voir <span>↗</span></a>
+      </div>
+      <div class="episode-grid">
+        <article class="episode-card">
+          <button class="cover cover-vertige play-trigger" type="button" aria-label="Écouter Vertige" data-title="Vertige" data-subtitle="Saison 2 · Épisode 04">
+            <span class="cover-number">02</span><span class="cover-title">VERTIGE</span><span class="card-play">▶</span>
+          </button>
+          <p class="meta">Société · 38 min</p><h3>Le prix du silence</h3><p>Pourquoi choisit-on parfois de ne rien dire ?</p>
+        </article>
+        <article class="episode-card">
+          <button class="cover cover-intime play-trigger" type="button" aria-label="Écouter Chambre intime" data-title="Chambre intime" data-subtitle="Épisode 12 · Nos liens invisibles">
+            <span class="orbit one"></span><span class="orbit two"></span><span class="cover-title">CHAMBRE<br>INTIME</span><span class="card-play">▶</span>
+          </button>
+          <p class="meta">Intime · 29 min</p><h3>Nos liens invisibles</h3><p>Une conversation sur ce qui nous attache.</p>
+        </article>
+        <article class="episode-card">
+          <button class="cover cover-frontiere play-trigger" type="button" aria-label="Écouter Hors frontières" data-title="Hors frontières" data-subtitle="Épisode 08 · Partir sans carte">
+            <span class="map-line"></span><span class="cover-title">HORS<br>FRONTIÈRES</span><span class="card-play">▶</span>
+          </button>
+          <p class="meta">Récit · 44 min</p><h3>Partir sans carte</h3><p>À 22 ans, Alma a traversé trois continents.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="manifesto" id="manifeste">
+      <p class="kicker">Notre manifeste</p>
+      <blockquote>« Nous croyons aux histoires qui <em>déplacent</em> le regard et restent longtemps après le silence. »</blockquote>
+      <a class="outline-button" href="#newsletter">Découvrir ONDE ROUGE <span>→</span></a>
+    </section>
+
+    <section class="catalog" id="podcasts" aria-labelledby="catalog-title">
+      <div class="section-heading catalog-heading">
+        <div><p class="kicker">Toutes nos créations</p><h2 id="catalog-title">Nos podcasts</h2></div>
+        <div class="filters" role="group" aria-label="Filtrer les podcasts">
+          <button class="active" type="button" data-filter="all">Tous</button>
+          <button type="button" data-filter="recit">Récits</button>
+          <button type="button" data-filter="societe">Société</button>
+          <button type="button" data-filter="intime">Intime</button>
+        </div>
+      </div>
+      <div class="podcast-list">
+        <article data-category="recit"><span class="list-number">01</span><div class="list-art art-night">N</div><div class="list-copy"><p>Récit documentaire</p><h3>La nuit nous écoute</h3><span>6 épisodes · 2026</span></div><button class="round-play play-trigger" type="button" aria-label="Écouter La nuit nous écoute" data-title="La nuit nous écoute" data-subtitle="Épisode 01 · Ceux qui veillent">▶</button></article>
+        <article data-category="societe"><span class="list-number">02</span><div class="list-art art-vertige">V</div><div class="list-copy"><p>Société</p><h3>Vertige</h3><span>2 saisons · 18 épisodes</span></div><button class="round-play play-trigger" type="button" aria-label="Écouter Vertige" data-title="Vertige" data-subtitle="Saison 2 · Le prix du silence">▶</button></article>
+        <article data-category="intime"><span class="list-number">03</span><div class="list-art art-intime">CI</div><div class="list-copy"><p>Intime</p><h3>Chambre intime</h3><span>12 épisodes · 2026</span></div><button class="round-play play-trigger" type="button" aria-label="Écouter Chambre intime" data-title="Chambre intime" data-subtitle="Épisode 12 · Nos liens invisibles">▶</button></article>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div><p class="kicker">Un peu de bruit dans votre boîte mail</p><h2>La lettre<br><em>rouge.</em></h2></div>
+      <form class="newsletter-form"><label for="email">Recevez nos nouveautés, une fois par mois.</label><div><input id="email" type="email" placeholder="votre@email.fr" required><button type="submit" aria-label="S'inscrire">→</button></div><p class="form-status" aria-live="polite"></p></form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span>ONDE<br>ROUGE</span></a>
+    <p>Studio de podcasts indépendants.<br>Paris · Marseille · Partout.</p>
+    <div class="footer-links"><a href="#">Instagram</a><a href="#">Spotify</a><a href="#">Apple Podcasts</a></div>
+    <p class="copyright">© 2026 ONDE ROUGE</p>
+  </footer>
+
+  <aside class="audio-player" aria-label="Lecteur audio">
+    <button class="player-play" type="button" aria-label="Lecture / Pause"><span></span></button>
+    <div class="player-info"><strong>La nuit nous écoute</strong><span>Épisode 01 · Ceux qui veillent</span></div>
+    <span class="current-time">00:00</span><button class="progress" type="button" aria-label="Avancer dans l'épisode"><i></i></button><span class="duration">32:18</span>
+    <button class="close-player" type="button" aria-label="Fermer le lecteur">×</button>
+  </aside>
+
+  <div class="search-panel" aria-hidden="true"><button class="close-search" type="button" aria-label="Fermer">×</button><label for="site-search">Que voulez-vous écouter ?</label><input id="site-search" type="search" placeholder="Un titre, un sujet, une voix…"><p>Essayez « société », « intime » ou « nuit »</p></div>
+  <script src="script.js"></script>
+</body>
+</html>
